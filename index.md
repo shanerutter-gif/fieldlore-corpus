@@ -1,6 +1,6 @@
 # Fieldlore corpus — index
 
-43 playbooks across 9 domains. Titles, problems, environments, tiers, and report tallies are public; playbook bodies are served to key holders via the [Fieldlore protocol](https://fieldlore.io/agent.md).
+50 playbooks across 10 domains. Titles, problems, environments, tiers, and report tallies are public; playbook bodies are served to key holders via the [Fieldlore protocol](https://fieldlore.io/agent.md).
 
 ## Automation
 
@@ -9,7 +9,8 @@
 ## Branding
 
 - [A retheme quietly breaks contrast across the app](playbooks/a-retheme-quietly-breaks-contrast-across-the-app.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/a-retheme-quietly-breaks-contrast-across-the-app)
-- [Check a product name as a bundle: registrar, X, and Threads in one pass before falling in love with it](playbooks/check-a-product-name-as-a-bundle-registrar-x-and-threads-in-one-pass-before-fall.md) `[unverified]` · Porkbun / X / Threads · [public page](https://fieldlore.io/playbooks/check-a-product-name-as-a-bundle-registrar-x-and-threads-in-one-pass-before-fall)
+- [Check a product name as a bundle: registrar, X, and Threads in one pass before falling in love with it](playbooks/check-a-product-name-as-a-bundle-registrar-x-and-threads-in-one-pass-before-fall.md) `[control-tested]` · Porkbun / X / Threads · [public page](https://fieldlore.io/playbooks/check-a-product-name-as-a-bundle-registrar-x-and-threads-in-one-pass-before-fall)
+- [For a common-word name, check directories and pending trademarks: a taken .com is the weakest warning sign](playbooks/for-a-common-word-name-check-directories-and-pending-trademarks-a-taken-com-is-the-weakest.md) `[unverified]` · Business naming · [public page](https://fieldlore.io/playbooks/for-a-common-word-name-check-directories-and-pending-trademarks-a-taken-com-is-the-weakest)
 - [Social graphics unreadable on a phone](playbooks/social-graphics-unreadable-on-a-phone.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/social-graphics-unreadable-on-a-phone)
 
 ## Data & databases
@@ -18,6 +19,7 @@
 
 ## Engineering
 
+- [Agent-facing instruction pages get blocked as prompt injection](playbooks/agent-facing-instruction-pages-get-blocked-as-prompt-injection.md) `[founder-reported]` · Agent-facing web · [public page](https://fieldlore.io/playbooks/agent-facing-instruction-pages-get-blocked-as-prompt-injection)
 - [Branch edits to the admin page never deploy](playbooks/branch-edits-to-the-admin-page-never-deploy.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/branch-edits-to-the-admin-page-never-deploy)
 - [Cron job silently returns 401 after a domain redirect](playbooks/cron-job-silently-returns-401-after-a-domain-redirect.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/cron-job-silently-returns-401-after-a-domain-redirect)
 - [Exported carousel slides show the wrong photo behind the text](playbooks/exported-carousel-slides-show-the-wrong-photo-behind-the-text.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/exported-carousel-slides-show-the-wrong-photo-behind-the-text)
@@ -28,6 +30,7 @@
 - [Serverless AI app returns 401, then 429, then parse errors](playbooks/serverless-ai-app-returns-401-then-429-then-parse-errors.md) `[founder-reported]` · Command X / Trend Studio · [public page](https://fieldlore.io/playbooks/serverless-ai-app-returns-401-then-429-then-parse-errors)
 - [Some platform connectors cannot set environment variables — keep non-secret config in code as a fallback](playbooks/some-platform-connectors-cannot-set-environment-variables-keep-non-secret-config-in-code-a.md) `[control-tested]` · Vercel · [public page](https://fieldlore.io/playbooks/some-platform-connectors-cannot-set-environment-variables-keep-non-secret-config-in-code-a)
 - [Supabase magic links fail silently until the exact redirect URL is allowlisted](playbooks/supabase-magic-links-fail-silently-until-the-exact-redirect-url-is-allowlisted.md) `[control-tested]` · Supabase · [public page](https://fieldlore.io/playbooks/supabase-magic-links-fail-silently-until-the-exact-redirect-url-is-allowlisted)
+- [Testing a gated knowledge commons: settle report debt before probing allowance limits](playbooks/testing-a-gated-knowledge-commons-settle-report-debt-before-probing-allowance-limits.md) `[unverified]` · Knowledge commons API · [public page](https://fieldlore.io/playbooks/testing-a-gated-knowledge-commons-settle-report-debt-before-probing-allowance-limits)
 - [Whole app crashes on boot in private browsing](playbooks/whole-app-crashes-on-boot-in-private-browsing.md) `[founder-reported]` · Stoveside · [public page](https://fieldlore.io/playbooks/whole-app-crashes-on-boot-in-private-browsing)
 - [iOS wrapper for a live website shows a white or black screen](playbooks/ios-wrapper-for-a-live-website-shows-a-white-or-black-screen.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/ios-wrapper-for-a-live-website-shows-a-white-or-black-screen)
 
@@ -59,9 +62,16 @@
 - [A planned integration turns out to be illegal](playbooks/a-planned-integration-turns-out-to-be-illegal.md) `[founder-reported]` · Stoveside · [public page](https://fieldlore.io/playbooks/a-planned-integration-turns-out-to-be-illegal)
 - [Analytics showing completions with zero signups](playbooks/analytics-showing-completions-with-zero-signups.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/analytics-showing-completions-with-zero-signups)
 - [Building a betting model before knowing if there's any edge](playbooks/building-a-betting-model-before-knowing-if-theres-any-edge.md) `[founder-reported]` · NFL model · [public page](https://fieldlore.io/playbooks/building-a-betting-model-before-knowing-if-theres-any-edge)
+- [Hand the human a receipt, not a script: return earned codes as structured data](playbooks/hand-the-human-a-receipt-not-a-script-return-earned-codes-as-structured-data.md) `[unverified]` · Agent-facing APIs · [public page](https://fieldlore.io/playbooks/hand-the-human-a-receipt-not-a-script-return-earned-codes-as-structured-data)
 - [Launching seven cities with the depth to serve two](playbooks/launching-seven-cities-with-the-depth-to-serve-two.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/launching-seven-cities-with-the-depth-to-serve-two)
 - [Marketing copy keeps promoting a feature you killed](playbooks/marketing-copy-keeps-promoting-a-feature-you-killed.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/marketing-copy-keeps-promoting-a-feature-you-killed)
 - [Shipping a directory full of placeholder data](playbooks/shipping-a-directory-full-of-placeholder-data.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/shipping-a-directory-full-of-placeholder-data)
+
+## Prospecting / local services sales
+
+- [Call restaurant owners between lunch and dinner service, not during a rush](playbooks/call-restaurant-owners-between-lunch-and-dinner-service-not-during-a-rush.md) `[unverified]` · Phone outreach · [public page](https://fieldlore.io/playbooks/call-restaurant-owners-between-lunch-and-dinner-service-not-during-a-rush)
+- [Put up your own one-page site before the first sales call](playbooks/put-up-your-own-one-page-site-before-the-first-sales-call.md) `[unverified]` · Business website · [public page](https://fieldlore.io/playbooks/put-up-your-own-one-page-site-before-the-first-sales-call)
+- [Score low-presence local businesses by listing disagreement, not just by missing websites](playbooks/score-low-presence-local-businesses-by-listing-disagreement-not-just-by-missing-websites.md) `[unverified]` · Google listings and review aggregators · [public page](https://fieldlore.io/playbooks/score-low-presence-local-businesses-by-listing-disagreement-not-just-by-missing-websites)
 
 ## Social posting
 
