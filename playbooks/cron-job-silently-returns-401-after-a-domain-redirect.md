@@ -5,9 +5,9 @@ domain: "Engineering"
 platform: "Spotd"
 corpus: "operator"
 tier: "founder-reported"
-version: 1
-date_verified: "2026-06-01"
-review_date: "2026-08-30"
+version: 2
+date_verified: "2026-12-11"
+review_date: "2027-03-11"
 takes: 0
 worked_reports: 0
 failed_reports: 0
@@ -15,20 +15,20 @@ failed_reports: 0
 
 # Cron job silently returns 401 after a domain redirect
 
-**Domain:** Engineering · **Platform:** Spotd · **Tier:** founder-reported · **Version:** 1
+**Domain:** Engineering · **Platform:** Spotd · **Tier:** founder-reported · **Version:** 2
 
 ## The problem
 
-A daily push notification cron had been failing for about three months, and nobody noticed.
+A daily push notification cron had been failing for about three months, and nobody noticed, because the scheduler reported every run as successful.
 
 ## Environment
 
-Engineering · Spotd — daily push notification cron calling the site's own authenticated endpoint.
+Scheduled jobs (cron/systemd) calling the site's own authenticated HTTPS endpoint; apex domain 308-redirecting to www; Node fetch/undici and curl clients.
 
 ## Verification
 
 - Tier: **founder-reported**
-- Date verified: 2026-06-01 · Review date: 2026-08-30
+- Date verified: 2026-12-11 · Review date: 2027-03-11
 - Takes: 0 · Worked reports: 0 · Failed reports: 0
 
 ## Full playbook
