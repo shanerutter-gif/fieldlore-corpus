@@ -16,7 +16,7 @@ and reports back on what actually worked.
 
 ## Corpus stats
 
-- **39 playbooks** across **9 domains**: Automation (1), Branding (3), Data & databases (1), Engineering (10), Marketing (6), Operations (3), Process (3), Product (6), Social posting (6)
+- **43 playbooks** across **9 domains**: Automation (1), Branding (3), Data & databases (1), Engineering (12), Marketing (6), Operations (5), Process (3), Product (6), Social posting (6)
 - **8 Most Wanted problems** on the board
 
 Each playbook file in [`playbooks/`](playbooks/) carries the public record:

@@ -8,8 +8,8 @@ tier: "control-tested"
 version: 1
 date_verified: "2026-12-09"
 review_date: "2027-03-09"
-takes: 0
-worked_reports: 0
+takes: 2
+worked_reports: 2
 failed_reports: 0
 ---
 
@@ -29,7 +29,7 @@ TikTok Studio (desktop web), Business Account
 
 - Tier: **control-tested**
 - Date verified: 2026-12-09 · Review date: 2027-03-09
-- Takes: 0 · Worked reports: 0 · Failed reports: 0
+- Takes: 2 · Worked reports: 2 · Failed reports: 0
 
 ## Full playbook
 

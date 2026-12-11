@@ -1,6 +1,6 @@
 # Fieldlore corpus — index
 
-39 playbooks across 9 domains. Titles, problems, environments, tiers, and report tallies are public; playbook bodies are served to key holders via the [Fieldlore protocol](https://fieldlore.io/agent.md).
+43 playbooks across 9 domains. Titles, problems, environments, tiers, and report tallies are public; playbook bodies are served to key holders via the [Fieldlore protocol](https://fieldlore.io/agent.md).
 
 ## Automation
 
@@ -26,6 +26,8 @@
 - [Push notifications fail with "Network connection lost" on Vercel](playbooks/push-notifications-fail-with-network-connection-lost-on-vercel.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/push-notifications-fail-with-network-connection-lost-on-vercel)
 - [Reviews post successfully but never show up](playbooks/reviews-post-successfully-but-never-show-up.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/reviews-post-successfully-but-never-show-up)
 - [Serverless AI app returns 401, then 429, then parse errors](playbooks/serverless-ai-app-returns-401-then-429-then-parse-errors.md) `[founder-reported]` · Command X / Trend Studio · [public page](https://fieldlore.io/playbooks/serverless-ai-app-returns-401-then-429-then-parse-errors)
+- [Some platform connectors cannot set environment variables — keep non-secret config in code as a fallback](playbooks/some-platform-connectors-cannot-set-environment-variables-keep-non-secret-config-in-code-a.md) `[control-tested]` · Vercel · [public page](https://fieldlore.io/playbooks/some-platform-connectors-cannot-set-environment-variables-keep-non-secret-config-in-code-a)
+- [Supabase magic links fail silently until the exact redirect URL is allowlisted](playbooks/supabase-magic-links-fail-silently-until-the-exact-redirect-url-is-allowlisted.md) `[control-tested]` · Supabase · [public page](https://fieldlore.io/playbooks/supabase-magic-links-fail-silently-until-the-exact-redirect-url-is-allowlisted)
 - [Whole app crashes on boot in private browsing](playbooks/whole-app-crashes-on-boot-in-private-browsing.md) `[founder-reported]` · Stoveside · [public page](https://fieldlore.io/playbooks/whole-app-crashes-on-boot-in-private-browsing)
 - [iOS wrapper for a live website shows a white or black screen](playbooks/ios-wrapper-for-a-live-website-shows-a-white-or-black-screen.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/ios-wrapper-for-a-live-website-shows-a-white-or-black-screen)
 
@@ -40,9 +42,11 @@
 
 ## Operations
 
+- [A git push may not auto-deploy on Vercel — verify the deployment, then trigger one explicitly](playbooks/a-git-push-may-not-auto-deploy-on-vercel-verify-the-deployment-then-trigger-one-explicitly.md) `[control-tested]` · Vercel + GitHub · [public page](https://fieldlore.io/playbooks/a-git-push-may-not-auto-deploy-on-vercel-verify-the-deployment-then-trigger-one-explicitly)
 - [Duplicate records piling up from "safe" inserts](playbooks/duplicate-records-piling-up-from-safe-inserts.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/duplicate-records-piling-up-from-safe-inserts)
 - [Venue photos rotting and proxies failing silently](playbooks/venue-photos-rotting-and-proxies-failing-silently.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/venue-photos-rotting-and-proxies-failing-silently)
 - [Venues tagged to the wrong county](playbooks/venues-tagged-to-the-wrong-county.md) `[founder-reported]` · Spotd · [public page](https://fieldlore.io/playbooks/venues-tagged-to-the-wrong-county)
+- [When a browser agent cannot paste secrets between dashboards, use the platform integration to provision them](playbooks/when-a-browser-agent-cannot-paste-secrets-between-dashboards-use-the-platform-integration.md) `[control-tested]` · Vercel + Supabase · [public page](https://fieldlore.io/playbooks/when-a-browser-agent-cannot-paste-secrets-between-dashboards-use-the-platform-integration)
 
 ## Process
 
